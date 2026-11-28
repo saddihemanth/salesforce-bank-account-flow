@@ -33,5 +33,5 @@ See /screenshots
 4. Run the flow from Setup > Flows
 
 ## Author
-[Saddi Hemanth Reddy] | [Trailhead profile link]# salesforce-bank-account-flow
+[Saddi Hemanth Reddy] salesforce-bank-account-flow
 Salesforce Screen Flow that creates bank accounts via an external service, avoids duplicates, and links the result to the User record.
