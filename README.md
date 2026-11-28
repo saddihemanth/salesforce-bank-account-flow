@@ -144,5 +144,5 @@ salesforce-bank-account-flow/
 ## 👤 Author
 **Saddi Hemanth Reddy**
 GitHub: [@saddihemanth](https://github.com/saddihemanth)
-Trailhead: [https://www.salesforce.com/trailblazer/hngmlt4abchtvtns5o]
+Trailhead: https://www.salesforce.com/trailblazer/hngmlt4abchtvtns5o
 
