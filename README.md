@@ -96,8 +96,8 @@ flowchart TD
 
 ## 📸 Screenshots
 
-| Flow Canvas | Flow Variables |
-|---|---|
+| Flow Canvas | Flow Variables | User Screen |
+|---|---|---|
 | 
 
 ![Flow canvas](screenshots/flow-canvas.png)
@@ -106,8 +106,11 @@ flowchart TD
 
 ![Flow variables](screenshots/flow-variables.png)
 
- |
+ | 
 
+![Flow screen](screenshots/flow-screen.png)
+
+ |
 ## ⚙️ Setup
 1. Create a free [Salesforce Developer Edition](https://developer.salesforce.com/signup) org.
 2. Configure the External Service and Named Credential.
