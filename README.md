@@ -125,7 +125,8 @@ flowchart TD
 salesforce-bank-account-flow/
 ├── screenshots/
 │   ├── flow-canvas.png
-│   └── flow-variables.png
+│   ├── flow-variables.png
+│   └── flow-screen.png
 └── README.md
 ```
 
@@ -143,3 +144,5 @@ salesforce-bank-account-flow/
 ## 👤 Author
 **Saddi Hemanth Reddy**
 GitHub: [@saddihemanth](https://github.com/saddihemanth)
+Trailhead: [https://www.salesforce.com/trailblazer/hngmlt4abchtvtns5o]
+
