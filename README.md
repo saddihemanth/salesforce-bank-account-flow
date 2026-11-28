@@ -10,18 +10,15 @@
 
 
 
-
-![Flow](https://img.shields.io/badge/Flow-Screen%20Flow-1B96FF)
-
-
-
-
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+[![Flow](https://img.shields.io/badge/Flow-Screen%20Flow-1B96FF)](screenshots/flow-canvas.png)
 
 
 
 
-![Trailhead](https://img.shields.io/badge/Trailhead-Project-0B5CAB)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](screenshots/flow-variables.png)
+
+
+[![Trailhead](https://img.shields.io/badge/Trailhead-Project-0B5CAB)](https://www.salesforce.com/trailblazer/YOUR-USERNAME))
 
 
 
