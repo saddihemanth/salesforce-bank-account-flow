@@ -18,7 +18,7 @@
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen)](screenshots/flow-variables.png)
 
 
-[![Trailhead](https://img.shields.io/badge/Trailhead-Project-0B5CAB)](https://www.salesforce.com/trailblazer/YOUR-USERNAME))
+[![Trailhead](https://img.shields.io/badge/Trailhead-Project-0B5CAB)](https://www.salesforce.com/trailblazer/YOUR-USERNAME)
 
 
 
