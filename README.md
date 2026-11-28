@@ -6,11 +6,7 @@
 
 
 
-[
-
-![Salesforce](https://img.shields.io/badge/Salesforce-Developer%20Edition-00A1E0)
-
-](https://developer.salesforce.com/signup)
+[![Salesforce](https://img.shields.io/badge/Salesforce-Developer%20Edition-00A1E0)](https://developer.salesforce.com/signup)
 
 
 
